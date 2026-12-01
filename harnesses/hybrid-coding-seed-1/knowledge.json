@@ -1,0 +1,68 @@
+[
+ {
+  "id": "k_loc_priors",
+  "text": "Typical ALFWorld storage: cups/mugs/bowls/plates/cutlery on countertops, in cabinets, shelves, dining tables, sinkbasins. Food (apple, tomato, potato, egg, lettuce, bread) on countertops, in fridges, dining tables. Cloths in bathtubbasins/carts/towelholders. Tissueboxes on sidetables/coffeetables/dressers/carts. Toiletpaper on toilets/in cabinets. Books/pens/cellphones/creditcards on dressers/desks/sidetables/coffeetables. Spraybottles/soapbottles on countertops/cabinets/carts/sinkbasins.",
+  "source": [
+   "train:0005",
+   "train:0017",
+   "train:0019",
+   "train:0021",
+   "train:0023",
+   "train:0028",
+   "train:0031",
+   "train:0033",
+   "train:0035",
+   "train:0037",
+   "train:0038",
+   "train:0042",
+   "train:0043",
+   "train:0044",
+   "train:0049"
+  ]
+ },
+ {
+  "id": "k_stations",
+  "text": "Heat: at microwave 1 or a stoveburner use 'heat OBJ N with microwave 1'. Clean: at sinkbasin 1 or bathtubbasin 1 use 'clean OBJ N with sinkbasin 1'. Cool: at fridge 1 use 'cool OBJ N with fridge 1'. One action; 'You heat/clean/cool the OBJ' confirms it.",
+  "source": [
+   "train:0019",
+   "train:0021",
+   "train:0023",
+   "train:0028",
+   "train:0031",
+   "train:0033",
+   "train:0035",
+   "train:0037",
+   "train:0038",
+   "train:0042",
+   "train:0043",
+   "train:0044",
+   "train:0049",
+   "train:0034",
+   "train:0018"
+  ]
+ },
+ {
+  "id": "k_search",
+  "text": "Failed training episodes burned all 50 steps searching: they visited cabinet 1..16 one by one, or oscillated between sinkbasin and microwave without taking the object. Fix: take the goal object as soon as a take action is admissible; open only closed containers with unknown contents; never revisit a fully recorded location.",
+  "source": [
+   "train:0005",
+   "train:0017",
+   "train:0019",
+   "train:0028",
+   "train:0035"
+  ]
+ },
+ {
+  "id": "k_move",
+  "text": "Placement is 'move OBJ N to TARGET N' while holding OBJ at the target. The target may be furniture (sidetable, armchair, diningtable, garbagecan, countertop, fridge, microwave, cabinet, cart). Go to the target base first, then move.",
+  "source": [
+   "train:0000",
+   "train:0018",
+   "train:0034",
+   "train:0021",
+   "train:0023",
+   "train:0031",
+   "train:0033"
+  ]
+ }
+]

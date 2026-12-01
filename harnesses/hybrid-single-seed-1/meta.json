@@ -1,0 +1,11 @@
+{
+  "version": "hybrid-single-1-main",
+  "condition": "hybrid",
+  "optimizer": "single",
+  "seed": 1,
+  "sha256": {
+    "core.py": "1e09b012226996694d0f2e752fb956e0f2de17446e1a2833e7b2bbae22918f96",
+    "principles.md": "c520004d0e4ad1a9e27d45b07ab82a01d714bba83ce02626044f1c8ef7de9899",
+    "knowledge.json": "5f000d5ad41770a2882ddfc22f3e95b2a27ec21bf15d302af18bc583b3d9d45a"
+  }
+}

@@ -1,0 +1,11 @@
+{
+  "version": "hybrid-playbook-2-main",
+  "condition": "hybrid",
+  "optimizer": "playbook",
+  "seed": 2,
+  "sha256": {
+    "core.py": "9d98b2da4361ea4214936b4bd036e3a1d28294d2f9583569cc245bfff5a482b7",
+    "principles.md": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "knowledge.json": "f583d9954a9ae8093452f031d5ca6c111dea8b9779d76ebe53149f6c763fd4be"
+  }
+}

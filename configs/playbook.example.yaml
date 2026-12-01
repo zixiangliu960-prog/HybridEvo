@@ -1,0 +1,14 @@
+fake: false
+run_dir: runs/playbook-generation
+playbook_input_root: runs/recorded
+playbook_chain_roots:
+  - chains/seed-1
+  - chains/seed-2
+  - chains/seed-3
+  - chains/seed-4
+  - chains/seed-5
+  - chains/seed-6
+proposer:
+  base_url: https://api.example.com/v1
+  model: your-optimizer-model
+  api_key_env: HYBRIDEVO_PROPOSER_KEY

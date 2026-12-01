@@ -1,0 +1,95 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1360" height="976" viewBox="0 0 1360 976" role="img" aria-labelledby="title description">
+<title id="title">HybridEvo: hybrid harness execution and evolution</title>
+<desc id="description">The trusted host masks goal inputs to mechanism code, restores the goal in model requests, and injects natural-language knowledge. A frozen executor proposes actions, whose provenance is checked by the host. A separate optimizer reads search traces, proposes improvement and exploration candidates, and evaluates them before updating the harness. Periodic consolidation turns experience into reusable principles.</desc>
+<defs>
+      <marker id="gray" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M 1 1 L 9 5 L 1 9 Z" fill="#748298"/></marker>
+      <marker id="teal" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M 1 1 L 9 5 L 1 9 Z" fill="#087f83"/></marker>
+    </defs>
+<g font-family="Arial, Helvetica, DejaVu Sans, sans-serif">
+<rect x="0" y="0" width="1360" height="976" rx="24" fill="#ffffff" stroke="none" stroke-width="1.5" />
+<rect x="40" y="38" width="10" height="55" rx="5" fill="#087f83" stroke="none" stroke-width="1.5" />
+<text x="68" y="66" font-size="34" font-weight="700" fill="#18283e" text-anchor="start"><tspan x="68" dy="0">HybridEvo</tspan></text>
+<text x="68" y="96" font-size="21" font-weight="400" fill="#5d6d82" text-anchor="start"><tspan x="68" dy="0">Evolve mechanisms and knowledge. Keep executor weights fixed.</tspan></text>
+<rect x="1056" y="43" width="264" height="44" rx="22" fill="#edf7f7" stroke="none" stroke-width="1.5" />
+<text x="1188" y="71" font-size="15" font-weight="700" fill="#087f83" text-anchor="middle"><tspan x="1188" dy="0">HYBRID REPRESENTATION</tspan></text>
+<rect x="40" y="124" width="1280" height="468" rx="20" fill="#f8fafc" stroke="#dce3eb" stroke-width="1.5" />
+<text x="64" y="157" font-size="17" font-weight="700" fill="#18283e" text-anchor="start"><tspan x="64" dy="0">01   EXECUTE</tspan></text>
+<text x="1278" y="157" font-size="17" font-weight="400" fill="#5d6d82" text-anchor="end"><tspan x="1278" dy="0">Each candidate runs through this interface</tspan></text>
+<rect x="64" y="202" width="214" height="78" rx="16" fill="#ffffff" stroke="#dce3eb" stroke-width="1.5" />
+<text x="84" y="234" font-size="21" font-weight="600" fill="#18283e" text-anchor="start"><tspan x="84" dy="0">Real task goal</tspan></text>
+<text x="84" y="260" font-size="17" font-weight="400" fill="#5d6d82" text-anchor="start"><tspan x="84" dy="0">Held by the host</tspan></text>
+<path d="M 171 280 V 302" fill="none" stroke="#748298" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#gray)"/>
+<rect x="64" y="306" width="214" height="64" rx="12" fill="#eff1f9" stroke="#d9d5ed" stroke-width="1.5" />
+<text x="171" y="345" font-size="20" font-weight="600" fill="#6552ab" text-anchor="middle"><tspan x="171" dy="0">Mask → {GOAL}</tspan></text>
+<path d="M 278 237 H 299 V 185 H 845 V 255" fill="none" stroke="#087f83" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#teal)"/>
+<rect x="521" y="172" width="200" height="25" rx="5" fill="#f8fafc" stroke="none" stroke-width="1.5" />
+<text x="621" y="190" font-size="16" font-weight="400" fill="#087f83" text-anchor="middle"><tspan x="621" dy="0">Bypasses mechanism code</tspan></text>
+<rect x="64" y="422" width="214" height="86" rx="16" fill="#ffffff" stroke="#dce3eb" stroke-width="1.5" />
+<text x="84" y="454" font-size="19" font-weight="600" fill="#18283e" text-anchor="start"><tspan x="84" dy="0">Environment state</tspan></text>
+<text x="84" y="482" font-size="17" font-weight="400" fill="#5d6d82" text-anchor="start"><tspan x="84" dy="0">Observation + actions</tspan></text>
+<text x="338" y="218" font-size="16" font-weight="700" fill="#6552ab" text-anchor="start"><tspan x="338" dy="0">EDITABLE HARNESS</tspan></text>
+<rect x="330" y="235" width="316" height="148" rx="16" fill="#f2effa" stroke="#d8d0ec" stroke-width="1.5" />
+<text x="352" y="268" font-size="23" font-weight="600" fill="#6552ab" text-anchor="start"><tspan x="352" dy="0">Mechanism code</tspan></text>
+<text x="352" y="297" font-size="18" font-weight="400" fill="#6552ab" text-anchor="start"><tspan x="352" dy="0">How the agent works</tspan></text>
+<text x="352" y="330" font-size="18" font-weight="400" fill="#5d6d82" text-anchor="start"><tspan x="352" dy="0">Explore · avoid loops</tspan><tspan x="352" dy="26">Manage context · track state</tspan></text>
+<path d="M 278 338 H 326" fill="none" stroke="#748298" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#gray)"/>
+<path d="M 278 467 H 302 V 362 H 326" fill="none" stroke="#748298" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#gray)"/>
+<path d="M 646 309 H 710" fill="none" stroke="#087f83" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#teal)"/>
+<text x="681" y="279" font-size="15" font-weight="400" fill="#5d6d82" text-anchor="middle"><tspan x="681" dy="0">Context</tspan><tspan x="681" dy="19">+ ranking</tspan></text>
+<rect x="330" y="407" width="316" height="114" rx="16" fill="#fff7e8" stroke="#ead6ad" stroke-width="1.5" />
+<text x="352" y="440" font-size="20" font-weight="600" fill="#986412" text-anchor="start"><tspan x="352" dy="0">Natural-language knowledge</tspan></text>
+<text x="352" y="470" font-size="18" font-weight="400" fill="#986412" text-anchor="start"><tspan x="352" dy="0">What the agent knows</tspan></text>
+<text x="352" y="497" font-size="17" font-weight="400" fill="#5d6d82" text-anchor="start"><tspan x="352" dy="0">Principles + reusable experience</tspan></text>
+<path d="M 646 465 H 710" fill="none" stroke="#087f83" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#teal)"/>
+<rect x="714" y="259" width="262" height="262" rx="16" fill="#ecf7f6" stroke="#9fcfcb" stroke-width="1.5" />
+<text x="738" y="296" font-size="24" font-weight="600" fill="#087f83" text-anchor="start"><tspan x="738" dy="0">Trusted host</tspan></text>
+<text x="738" y="323" font-size="17" font-weight="400" fill="#087f83" text-anchor="start"><tspan x="738" dy="0">Model-request boundary</tspan></text>
+<path d="M 738 342 H 952" fill="none" stroke="#a8cfca" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="738" y="378" font-size="18" font-weight="400" fill="#18283e" text-anchor="start"><tspan x="738" dy="0">Restore the real goal</tspan><tspan x="738" dy="34">Inject all knowledge</tspan><tspan x="738" dy="34">Forward the model call</tspan></text>
+<text x="738" y="492" font-size="17" font-weight="400" fill="#5d6d82" text-anchor="start"><tspan x="738" dy="0">No weights are updated</tspan></text>
+<path d="M 976 310 H 1016" fill="none" stroke="#087f83" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#teal)"/>
+<rect x="1020" y="259" width="268" height="116" rx="16" fill="#18283e" stroke="none" stroke-width="1.5" />
+<text x="1044" y="294" font-size="23" font-weight="600" fill="#ffffff" text-anchor="start"><tspan x="1044" dy="0">Frozen executor</tspan></text>
+<text x="1044" y="325" font-size="17" font-weight="400" fill="#c7d7e9" text-anchor="start"><tspan x="1044" dy="0">Reasons about the real goal</tspan></text>
+<text x="1044" y="351" font-size="17" font-weight="400" fill="#c7d7e9" text-anchor="start"><tspan x="1044" dy="0">Returns a proposed action</tspan></text>
+<path d="M 1154 375 V 398" fill="none" stroke="#087f83" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#teal)"/>
+<rect x="1020" y="402" width="268" height="68" rx="12" fill="#ecf7f6" stroke="#9fcfcb" stroke-width="1.5" />
+<text x="1154" y="429" font-size="14" font-weight="700" fill="#087f83" text-anchor="middle"><tspan x="1154" dy="0">HOST CHECK</tspan></text>
+<text x="1154" y="453" font-size="20" font-weight="600" fill="#087f83" text-anchor="middle"><tspan x="1154" dy="0">Action provenance</tspan></text>
+<path d="M 1154 470 V 494" fill="none" stroke="#087f83" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#teal)"/>
+<rect x="1020" y="498" width="268" height="49" rx="12" fill="#ffffff" stroke="#dce3eb" stroke-width="1.5" />
+<text x="1154" y="529" font-size="20" font-weight="600" fill="#18283e" text-anchor="middle"><tspan x="1154" dy="0">Environment</tspan></text>
+<path d="M 1154 547 V 568 H 171 V 512" fill="none" stroke="#748298" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#gray)"/>
+<rect x="498" y="553" width="348" height="25" rx="5" fill="#f8fafc" stroke="none" stroke-width="1.5" />
+<text x="672" y="572" font-size="17" font-weight="400" fill="#5d6d82" text-anchor="middle"><tspan x="672" dy="0">New observations + valid actions</tspan></text>
+<rect x="40" y="616" width="1280" height="310" rx="20" fill="#f8fafc" stroke="#dce3eb" stroke-width="1.5" />
+<text x="64" y="651" font-size="17" font-weight="700" fill="#18283e" text-anchor="start"><tspan x="64" dy="0">02   EVOLVE</tspan></text>
+<text x="1278" y="651" font-size="17" font-weight="400" fill="#5d6d82" text-anchor="end"><tspan x="1278" dy="0">One parent · two proposals · search-set selection</tspan></text>
+<rect x="64" y="680" width="218" height="126" rx="16" fill="#ffffff" stroke="#dce3eb" stroke-width="1.5" />
+<text x="84" y="710" font-size="15" font-weight="700" fill="#5d6d82" text-anchor="start"><tspan x="84" dy="0">SEARCH TRACES</tspan></text>
+<text x="84" y="743" font-size="21" font-weight="600" fill="#18283e" text-anchor="start"><tspan x="84" dy="0">Task experience</tspan></text>
+<text x="84" y="772" font-size="17" font-weight="400" fill="#5d6d82" text-anchor="start"><tspan x="84" dy="0">Outcomes + trajectories</tspan></text>
+<path d="M 282 743 H 304" fill="none" stroke="#748298" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#gray)"/>
+<rect x="308" y="680" width="262" height="126" rx="16" fill="#ffffff" stroke="#dce3eb" stroke-width="1.5" />
+<text x="328" y="710" font-size="15" font-weight="700" fill="#5d6d82" text-anchor="start"><tspan x="328" dy="0">OPTIMIZER</tspan></text>
+<text x="328" y="742" font-size="18" font-weight="600" fill="#18283e" text-anchor="start"><tspan x="328" dy="0">Single call / coding agent</tspan></text>
+<text x="328" y="773" font-size="15" font-weight="400" fill="#5d6d82" text-anchor="start"><tspan x="328" dy="0">+ optional experience playbook</tspan></text>
+<path d="M 570 743 H 592" fill="none" stroke="#748298" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#gray)"/>
+<rect x="596" y="680" width="262" height="126" rx="16" fill="#f2effa" stroke="#d8d0ec" stroke-width="1.5" />
+<text x="616" y="710" font-size="15" font-weight="700" fill="#6552ab" text-anchor="start"><tspan x="616" dy="0">TWO CANDIDATES</tspan></text>
+<text x="616" y="743" font-size="22" font-weight="600" fill="#6552ab" text-anchor="start"><tspan x="616" dy="0">Improve · Explore</tspan></text>
+<text x="616" y="773" font-size="17" font-weight="400" fill="#5d6d82" text-anchor="start"><tspan x="616" dy="0">Edit code and/or knowledge</tspan></text>
+<path d="M 858 743 H 880" fill="none" stroke="#748298" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#gray)"/>
+<rect x="884" y="680" width="404" height="126" rx="16" fill="#ecf7f6" stroke="#9fcfcb" stroke-width="1.5" />
+<text x="904" y="710" font-size="15" font-weight="700" fill="#087f83" text-anchor="start"><tspan x="904" dy="0">EVALUATE + SELECT</tspan></text>
+<text x="904" y="742" font-size="22" font-weight="600" fill="#087f83" text-anchor="start"><tspan x="904" dy="0">Test on search tasks</tspan></text>
+<text x="904" y="773" font-size="18" font-weight="400" fill="#18283e" text-anchor="start"><tspan x="904" dy="0">Accept improvements · retain otherwise</tspan></text>
+<path d="M 1086 806 V 845 H 173 V 810" fill="none" stroke="#087f83" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#teal)"/>
+<rect x="453" y="829" width="414" height="30" rx="6" fill="#f8fafc" stroke="none" stroke-width="1.5" />
+<text x="660" y="850" font-size="18" font-weight="400" fill="#087f83" text-anchor="middle"><tspan x="660" dy="0">Next round · retain the parent if rejected</tspan></text>
+<text x="64" y="896" font-size="18" font-weight="600" fill="#986412" text-anchor="start"><tspan x="64" dy="0">Periodic consolidation: experience → reusable principles</tspan></text>
+<text x="1288" y="896" font-size="18" font-weight="400" fill="#5d6d82" text-anchor="end"><tspan x="1288" dy="0">Both layers can evolve</tspan></text>
+<text x="40" y="955" font-size="17" font-weight="400" fill="#5d6d82" text-anchor="start"><tspan x="40" dy="0">Frozen prompts and gates · Goal-masked code inputs · Sandboxed candidate execution</tspan></text>
+<text x="1320" y="955" font-size="17" font-weight="700" fill="#087f83" text-anchor="end"><tspan x="1320" dy="0">hybridevo</tspan></text>
+</g>
+</svg>

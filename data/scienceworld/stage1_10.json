@@ -1,0 +1,62 @@
+[
+  {
+    "task_id": "6-2",
+    "task_name": "chemistry-mix-paint-secondary-color",
+    "variation": 2,
+    "split": "train"
+  },
+  {
+    "task_id": "4-4",
+    "task_name": "find-animal",
+    "variation": 2,
+    "split": "train"
+  },
+  {
+    "task_id": "2-1",
+    "task_name": "use-thermometer",
+    "variation": 1,
+    "split": "train"
+  },
+  {
+    "task_id": "3-3",
+    "task_name": "test-conductivity",
+    "variation": 1,
+    "split": "train"
+  },
+  {
+    "task_id": "6-1",
+    "task_name": "chemistry-mix",
+    "variation": 2,
+    "split": "train"
+  },
+  {
+    "task_id": "6-3",
+    "task_name": "chemistry-mix-paint-tertiary-color",
+    "variation": 2,
+    "split": "train"
+  },
+  {
+    "task_id": "1-4",
+    "task_name": "change-the-state-of-matter-of",
+    "variation": 3,
+    "split": "train"
+  },
+  {
+    "task_id": "2-2",
+    "task_name": "measure-melting-point-known-substance",
+    "variation": 3,
+    "split": "train"
+  },
+  {
+    "task_id": "7-1",
+    "task_name": "lifespan-longest-lived",
+    "variation": 3,
+    "split": "train"
+  },
+  {
+    "task_id": "4-3",
+    "task_name": "find-plant",
+    "variation": 2,
+    "split": "train"
+  }
+]

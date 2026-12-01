@@ -1,0 +1,302 @@
+[
+  {
+    "task_id": "4-1",
+    "task_name": "find-living-thing",
+    "variation": 2,
+    "split": "train"
+  },
+  {
+    "task_id": "3-2",
+    "task_name": "power-component-renewable-vs-nonrenewable-energy",
+    "variation": 3,
+    "split": "train"
+  },
+  {
+    "task_id": "1-3",
+    "task_name": "freeze",
+    "variation": 3,
+    "split": "train"
+  },
+  {
+    "task_id": "1-1",
+    "task_name": "boil",
+    "variation": 2,
+    "split": "train"
+  },
+  {
+    "task_id": "1-2",
+    "task_name": "melt",
+    "variation": 1,
+    "split": "train"
+  },
+  {
+    "task_id": "6-3",
+    "task_name": "chemistry-mix-paint-tertiary-color",
+    "variation": 1,
+    "split": "train"
+  },
+  {
+    "task_id": "3-4",
+    "task_name": "test-conductivity-of-unknown-substances",
+    "variation": 1,
+    "split": "train"
+  },
+  {
+    "task_id": "2-3",
+    "task_name": "measure-melting-point-unknown-substance",
+    "variation": 2,
+    "split": "train"
+  },
+  {
+    "task_id": "3-1",
+    "task_name": "power-component",
+    "variation": 3,
+    "split": "train"
+  },
+  {
+    "task_id": "1-4",
+    "task_name": "change-the-state-of-matter-of",
+    "variation": 2,
+    "split": "train"
+  },
+  {
+    "task_id": "2-1",
+    "task_name": "use-thermometer",
+    "variation": 2,
+    "split": "train"
+  },
+  {
+    "task_id": "1-3",
+    "task_name": "freeze",
+    "variation": 1,
+    "split": "train"
+  },
+  {
+    "task_id": "7-2",
+    "task_name": "lifespan-shortest-lived",
+    "variation": 1,
+    "split": "train"
+  },
+  {
+    "task_id": "2-2",
+    "task_name": "measure-melting-point-known-substance",
+    "variation": 2,
+    "split": "train"
+  },
+  {
+    "task_id": "1-4",
+    "task_name": "change-the-state-of-matter-of",
+    "variation": 3,
+    "split": "train"
+  },
+  {
+    "task_id": "4-3",
+    "task_name": "find-plant",
+    "variation": 2,
+    "split": "train"
+  },
+  {
+    "task_id": "7-1",
+    "task_name": "lifespan-longest-lived",
+    "variation": 3,
+    "split": "train"
+  },
+  {
+    "task_id": "6-1",
+    "task_name": "chemistry-mix",
+    "variation": 2,
+    "split": "train"
+  },
+  {
+    "task_id": "4-2",
+    "task_name": "find-non-living-thing",
+    "variation": 2,
+    "split": "train"
+  },
+  {
+    "task_id": "4-4",
+    "task_name": "find-animal",
+    "variation": 1,
+    "split": "train"
+  },
+  {
+    "task_id": "6-2",
+    "task_name": "chemistry-mix-paint-secondary-color",
+    "variation": 2,
+    "split": "train"
+  },
+  {
+    "task_id": "3-3",
+    "task_name": "test-conductivity",
+    "variation": 3,
+    "split": "train"
+  },
+  {
+    "task_id": "1-1",
+    "task_name": "boil",
+    "variation": 3,
+    "split": "train"
+  },
+  {
+    "task_id": "2-1",
+    "task_name": "use-thermometer",
+    "variation": 1,
+    "split": "train"
+  },
+  {
+    "task_id": "1-2",
+    "task_name": "melt",
+    "variation": 2,
+    "split": "train"
+  },
+  {
+    "task_id": "2-3",
+    "task_name": "measure-melting-point-unknown-substance",
+    "variation": 3,
+    "split": "train"
+  },
+  {
+    "task_id": "7-1",
+    "task_name": "lifespan-longest-lived",
+    "variation": 2,
+    "split": "train"
+  },
+  {
+    "task_id": "6-2",
+    "task_name": "chemistry-mix-paint-secondary-color",
+    "variation": 3,
+    "split": "train"
+  },
+  {
+    "task_id": "2-1",
+    "task_name": "use-thermometer",
+    "variation": 3,
+    "split": "train"
+  },
+  {
+    "task_id": "2-3",
+    "task_name": "measure-melting-point-unknown-substance",
+    "variation": 1,
+    "split": "train"
+  },
+  {
+    "task_id": "3-3",
+    "task_name": "test-conductivity",
+    "variation": 1,
+    "split": "train"
+  },
+  {
+    "task_id": "1-1",
+    "task_name": "boil",
+    "variation": 4,
+    "split": "train"
+  },
+  {
+    "task_id": "3-3",
+    "task_name": "test-conductivity",
+    "variation": 2,
+    "split": "train"
+  },
+  {
+    "task_id": "4-1",
+    "task_name": "find-living-thing",
+    "variation": 3,
+    "split": "train"
+  },
+  {
+    "task_id": "3-4",
+    "task_name": "test-conductivity-of-unknown-substances",
+    "variation": 2,
+    "split": "train"
+  },
+  {
+    "task_id": "1-3",
+    "task_name": "freeze",
+    "variation": 2,
+    "split": "train"
+  },
+  {
+    "task_id": "3-1",
+    "task_name": "power-component",
+    "variation": 2,
+    "split": "train"
+  },
+  {
+    "task_id": "2-2",
+    "task_name": "measure-melting-point-known-substance",
+    "variation": 1,
+    "split": "train"
+  },
+  {
+    "task_id": "3-2",
+    "task_name": "power-component-renewable-vs-nonrenewable-energy",
+    "variation": 2,
+    "split": "train"
+  },
+  {
+    "task_id": "6-3",
+    "task_name": "chemistry-mix-paint-tertiary-color",
+    "variation": 2,
+    "split": "train"
+  },
+  {
+    "task_id": "7-2",
+    "task_name": "lifespan-shortest-lived",
+    "variation": 2,
+    "split": "train"
+  },
+  {
+    "task_id": "2-2",
+    "task_name": "measure-melting-point-known-substance",
+    "variation": 3,
+    "split": "train"
+  },
+  {
+    "task_id": "3-1",
+    "task_name": "power-component",
+    "variation": 4,
+    "split": "train"
+  },
+  {
+    "task_id": "4-3",
+    "task_name": "find-plant",
+    "variation": 1,
+    "split": "train"
+  },
+  {
+    "task_id": "3-2",
+    "task_name": "power-component-renewable-vs-nonrenewable-energy",
+    "variation": 1,
+    "split": "train"
+  },
+  {
+    "task_id": "1-2",
+    "task_name": "melt",
+    "variation": 3,
+    "split": "train"
+  },
+  {
+    "task_id": "4-4",
+    "task_name": "find-animal",
+    "variation": 2,
+    "split": "train"
+  },
+  {
+    "task_id": "1-4",
+    "task_name": "change-the-state-of-matter-of",
+    "variation": 1,
+    "split": "train"
+  },
+  {
+    "task_id": "6-1",
+    "task_name": "chemistry-mix",
+    "variation": 1,
+    "split": "train"
+  },
+  {
+    "task_id": "4-2",
+    "task_name": "find-non-living-thing",
+    "variation": 1,
+    "split": "train"
+  }
+]

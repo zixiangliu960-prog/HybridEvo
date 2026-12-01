@@ -1,0 +1,16 @@
+fake: true
+environment: fixture
+run_dir: runs/fake
+representation: hybrid
+initial_harness: baselines/initial
+rounds: 1
+seed: 1
+fixture_episodes: 2
+search_size: 2
+proposer_kind: single
+playbook_enabled: false
+episode_workers: 1
+executor:
+  model: fake-executor
+proposer:
+  model: fake-proposer

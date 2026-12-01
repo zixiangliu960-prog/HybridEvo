@@ -1,0 +1,11 @@
+fake: false
+environment: scienceworld
+run_dir: runs/scienceworld
+representation: hybrid
+initial_harness: baselines/scienceworld
+evaluation_manifest: data/scienceworld/L1.json
+capacity_tokenizer: data/local/tokenizer.json
+executor:
+  base_url: https://api.example.com/v1
+  model: your-executor-model
+  api_key_env: HYBRIDEVO_EXECUTOR_KEY

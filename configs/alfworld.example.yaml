@@ -1,0 +1,25 @@
+fake: false
+environment: alfworld
+run_dir: runs/alfworld
+representation: hybrid
+initial_harness: baselines/initial
+rounds: 20
+seed: 1
+search_size: 50
+proposer_kind: single
+playbook_enabled: false
+episode_workers: 8
+data_dir: data/local/alfworld
+search_manifest: data/local/manifests/search.json
+validation_manifest: data/local/manifests/validation.json
+evaluation_manifest: data/local/manifests/evaluation.json
+clean_manifest: data/alfworld/L2_clean.json
+capacity_tokenizer: data/local/tokenizer.json
+executor:
+  base_url: http://localhost:8000/v1
+  model: Qwen3-8B
+  api_key_env: HYBRIDEVO_EXECUTOR_KEY
+proposer:
+  base_url: https://api.example.com/v1
+  model: your-optimizer-model
+  api_key_env: HYBRIDEVO_PROPOSER_KEY

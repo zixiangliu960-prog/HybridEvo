@@ -1,0 +1,362 @@
+[
+  {
+    "task_id": "7-3",
+    "task_name": "lifespan-longest-lived-then-shortest-lived",
+    "variation": 72,
+    "split": "dev"
+  },
+  {
+    "task_id": "7-3",
+    "task_name": "lifespan-longest-lived-then-shortest-lived",
+    "variation": 76,
+    "split": "dev"
+  },
+  {
+    "task_id": "7-3",
+    "task_name": "lifespan-longest-lived-then-shortest-lived",
+    "variation": 67,
+    "split": "dev"
+  },
+  {
+    "task_id": "7-3",
+    "task_name": "lifespan-longest-lived-then-shortest-lived",
+    "variation": 71,
+    "split": "dev"
+  },
+  {
+    "task_id": "7-3",
+    "task_name": "lifespan-longest-lived-then-shortest-lived",
+    "variation": 73,
+    "split": "dev"
+  },
+  {
+    "task_id": "7-3",
+    "task_name": "lifespan-longest-lived-then-shortest-lived",
+    "variation": 70,
+    "split": "dev"
+  },
+  {
+    "task_id": "7-3",
+    "task_name": "lifespan-longest-lived-then-shortest-lived",
+    "variation": 75,
+    "split": "dev"
+  },
+  {
+    "task_id": "8-2",
+    "task_name": "identify-life-stages-2",
+    "variation": 4,
+    "split": "dev"
+  },
+  {
+    "task_id": "8-2",
+    "task_name": "identify-life-stages-2",
+    "variation": 5,
+    "split": "dev"
+  },
+  {
+    "task_id": "10-2",
+    "task_name": "mendelian-genetics-unknown-plant",
+    "variation": 247,
+    "split": "dev"
+  },
+  {
+    "task_id": "10-2",
+    "task_name": "mendelian-genetics-unknown-plant",
+    "variation": 246,
+    "split": "dev"
+  },
+  {
+    "task_id": "10-2",
+    "task_name": "mendelian-genetics-unknown-plant",
+    "variation": 244,
+    "split": "dev"
+  },
+  {
+    "task_id": "10-2",
+    "task_name": "mendelian-genetics-unknown-plant",
+    "variation": 248,
+    "split": "dev"
+  },
+  {
+    "task_id": "10-2",
+    "task_name": "mendelian-genetics-unknown-plant",
+    "variation": 249,
+    "split": "dev"
+  },
+  {
+    "task_id": "10-2",
+    "task_name": "mendelian-genetics-unknown-plant",
+    "variation": 252,
+    "split": "dev"
+  },
+  {
+    "task_id": "10-2",
+    "task_name": "mendelian-genetics-unknown-plant",
+    "variation": 251,
+    "split": "dev"
+  },
+  {
+    "task_id": "10-1",
+    "task_name": "mendelian-genetics-known-plant",
+    "variation": 68,
+    "split": "dev"
+  },
+  {
+    "task_id": "10-1",
+    "task_name": "mendelian-genetics-known-plant",
+    "variation": 71,
+    "split": "dev"
+  },
+  {
+    "task_id": "10-1",
+    "task_name": "mendelian-genetics-known-plant",
+    "variation": 67,
+    "split": "dev"
+  },
+  {
+    "task_id": "10-1",
+    "task_name": "mendelian-genetics-known-plant",
+    "variation": 66,
+    "split": "dev"
+  },
+  {
+    "task_id": "10-1",
+    "task_name": "mendelian-genetics-known-plant",
+    "variation": 61,
+    "split": "dev"
+  },
+  {
+    "task_id": "10-1",
+    "task_name": "mendelian-genetics-known-plant",
+    "variation": 62,
+    "split": "dev"
+  },
+  {
+    "task_id": "10-1",
+    "task_name": "mendelian-genetics-known-plant",
+    "variation": 60,
+    "split": "dev"
+  },
+  {
+    "task_id": "5-1",
+    "task_name": "grow-plant",
+    "variation": 62,
+    "split": "dev"
+  },
+  {
+    "task_id": "5-1",
+    "task_name": "grow-plant",
+    "variation": 73,
+    "split": "dev"
+  },
+  {
+    "task_id": "5-1",
+    "task_name": "grow-plant",
+    "variation": 66,
+    "split": "dev"
+  },
+  {
+    "task_id": "5-1",
+    "task_name": "grow-plant",
+    "variation": 74,
+    "split": "dev"
+  },
+  {
+    "task_id": "5-1",
+    "task_name": "grow-plant",
+    "variation": 69,
+    "split": "dev"
+  },
+  {
+    "task_id": "5-1",
+    "task_name": "grow-plant",
+    "variation": 67,
+    "split": "dev"
+  },
+  {
+    "task_id": "5-1",
+    "task_name": "grow-plant",
+    "variation": 63,
+    "split": "dev"
+  },
+  {
+    "task_id": "5-2",
+    "task_name": "grow-fruit",
+    "variation": 75,
+    "split": "dev"
+  },
+  {
+    "task_id": "5-2",
+    "task_name": "grow-fruit",
+    "variation": 68,
+    "split": "dev"
+  },
+  {
+    "task_id": "5-2",
+    "task_name": "grow-fruit",
+    "variation": 64,
+    "split": "dev"
+  },
+  {
+    "task_id": "5-2",
+    "task_name": "grow-fruit",
+    "variation": 63,
+    "split": "dev"
+  },
+  {
+    "task_id": "5-2",
+    "task_name": "grow-fruit",
+    "variation": 66,
+    "split": "dev"
+  },
+  {
+    "task_id": "5-2",
+    "task_name": "grow-fruit",
+    "variation": 69,
+    "split": "dev"
+  },
+  {
+    "task_id": "5-2",
+    "task_name": "grow-fruit",
+    "variation": 70,
+    "split": "dev"
+  },
+  {
+    "task_id": "9-1",
+    "task_name": "inclined-plane-determine-angle",
+    "variation": 90,
+    "split": "dev"
+  },
+  {
+    "task_id": "9-1",
+    "task_name": "inclined-plane-determine-angle",
+    "variation": 87,
+    "split": "dev"
+  },
+  {
+    "task_id": "9-1",
+    "task_name": "inclined-plane-determine-angle",
+    "variation": 89,
+    "split": "dev"
+  },
+  {
+    "task_id": "9-1",
+    "task_name": "inclined-plane-determine-angle",
+    "variation": 94,
+    "split": "dev"
+  },
+  {
+    "task_id": "9-1",
+    "task_name": "inclined-plane-determine-angle",
+    "variation": 96,
+    "split": "dev"
+  },
+  {
+    "task_id": "9-1",
+    "task_name": "inclined-plane-determine-angle",
+    "variation": 84,
+    "split": "dev"
+  },
+  {
+    "task_id": "9-1",
+    "task_name": "inclined-plane-determine-angle",
+    "variation": 95,
+    "split": "dev"
+  },
+  {
+    "task_id": "9-3",
+    "task_name": "inclined-plane-friction-unnamed-surfaces",
+    "variation": 86,
+    "split": "dev"
+  },
+  {
+    "task_id": "9-3",
+    "task_name": "inclined-plane-friction-unnamed-surfaces",
+    "variation": 84,
+    "split": "dev"
+  },
+  {
+    "task_id": "9-3",
+    "task_name": "inclined-plane-friction-unnamed-surfaces",
+    "variation": 82,
+    "split": "dev"
+  },
+  {
+    "task_id": "9-3",
+    "task_name": "inclined-plane-friction-unnamed-surfaces",
+    "variation": 83,
+    "split": "dev"
+  },
+  {
+    "task_id": "9-3",
+    "task_name": "inclined-plane-friction-unnamed-surfaces",
+    "variation": 81,
+    "split": "dev"
+  },
+  {
+    "task_id": "9-3",
+    "task_name": "inclined-plane-friction-unnamed-surfaces",
+    "variation": 88,
+    "split": "dev"
+  },
+  {
+    "task_id": "9-3",
+    "task_name": "inclined-plane-friction-unnamed-surfaces",
+    "variation": 80,
+    "split": "dev"
+  },
+  {
+    "task_id": "8-1",
+    "task_name": "identify-life-stages-1",
+    "variation": 6,
+    "split": "dev"
+  },
+  {
+    "task_id": "8-1",
+    "task_name": "identify-life-stages-1",
+    "variation": 8,
+    "split": "dev"
+  },
+  {
+    "task_id": "8-1",
+    "task_name": "identify-life-stages-1",
+    "variation": 7,
+    "split": "dev"
+  },
+  {
+    "task_id": "9-2",
+    "task_name": "inclined-plane-friction-named-surfaces",
+    "variation": 699,
+    "split": "dev"
+  },
+  {
+    "task_id": "9-2",
+    "task_name": "inclined-plane-friction-named-surfaces",
+    "variation": 692,
+    "split": "dev"
+  },
+  {
+    "task_id": "9-2",
+    "task_name": "inclined-plane-friction-named-surfaces",
+    "variation": 695,
+    "split": "dev"
+  },
+  {
+    "task_id": "9-2",
+    "task_name": "inclined-plane-friction-named-surfaces",
+    "variation": 697,
+    "split": "dev"
+  },
+  {
+    "task_id": "9-2",
+    "task_name": "inclined-plane-friction-named-surfaces",
+    "variation": 700,
+    "split": "dev"
+  },
+  {
+    "task_id": "9-2",
+    "task_name": "inclined-plane-friction-named-surfaces",
+    "variation": 702,
+    "split": "dev"
+  }
+]

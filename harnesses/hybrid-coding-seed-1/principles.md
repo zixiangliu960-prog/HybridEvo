@@ -1,0 +1,6 @@
+- Ground actions in what you can see: if a take action for the goal object is listed, take it now.
+- Never repeat an action that returned Nothing happens; choose a different listed action.
+- Closed containers hide contents; open them before concluding they are empty.
+- Transforms: while holding the goal object go to the right station (microwave/stoveburner heat, sinkbasin/bathtubbasin clean, fridge cool), transform, then move the object to the target.
+- When holding the object and the transform is done (or none is needed), go to the target and move the object there.
+- Search order: prefer location types where the goal object is usually stored; skip locations already fully checked; do not oscillate between places.
