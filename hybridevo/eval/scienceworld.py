@@ -1,3 +1,4 @@
+"""Standalone ScienceWorld evaluation entry with private-thought host proxy and template checks."""
 import json,time,statistics
 from pathlib import Path
 from ..io import dump,load
@@ -7,6 +8,7 @@ from ..envs.scienceworld_proxy import Proxy,BudgetError
 from ..sandbox.runner import Sandbox,SandboxError
 
 def evaluate(source,tasks,out,group='hybrid'):
+    """Evaluate a materialized harness on ScienceWorld tasks (sealed official test splits rejected)."""
     out=Path(out);rows=[]
     for task in tasks:
         if task['split']=='test':raise ValueError('Official test split sealed')

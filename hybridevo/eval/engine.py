@@ -23,6 +23,7 @@ def tasks(split):
     return rows
 
 def episode(task,source,out,group):
+    """Run one ALFWorld or fixture episode inside a fresh OS sandbox with action provenance checks."""
     c=current();folder=Path(out)/'episodes'/task['id'].replace(':','_');folder.mkdir(parents=True,exist_ok=True)
     cached=folder/'result.json'
     if cached.exists():
@@ -82,6 +83,7 @@ def episode(task,source,out,group):
     return row
 
 def summarize(rows):
+    """Aggregate split/level metrics; L2 applies the 152-game clean pool while preserving all cost records."""
     result={'advice_violations':sum(r.get('advice_violations',0) for r in rows),'errors':dict(Counter(r['failure_reason'] for r in rows if r.get('failure_reason')))}
     for split in ('train','val','eval'):
         rr=[r for r in rows if r.get('split')==split];types={}

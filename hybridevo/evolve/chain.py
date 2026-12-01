@@ -1,3 +1,11 @@
+"""Main evolution chain: per-round improve/explore search and 5-round consolidation.
+
+Each round proposes two candidates from the same parent on search-split traces,
+evaluates them in fresh OS sandboxes, and updates the parent only on verified
+search gains (monitoring evaluations are drained separately and never select).
+Every fifth round in hybrid mode runs ``integrate()`` to distill task experience
+into reusable principles or compact mechanism code under a separate rule.
+"""
 import argparse,ast,difflib,fcntl,os,time
 from pathlib import Path
 from ..io import load,dump,emit
@@ -19,6 +27,7 @@ def validation(engine,source,out,group,scheduled):
     if str(out) not in scheduled:engine.submit(source,out,'val',group);scheduled.add(str(out))
 
 def fast(number,rd,parent,history,engine,conf,scheduled):
+    """Run one search round: propose improve/explore candidates, evaluate, and gate update."""
     group=conf['group'];candidates=[]
     if (rd/'result.json').exists():result=load(rd/'result.json')
     else:
@@ -69,6 +78,7 @@ def smoke_tasks(dataset):
     return chosen
 
 def integrate(number,sd,parent,history,engine,conf,scheduled,forced=False):
+    """Run periodic consolidation: 5-task smoke check (up to 2 retries) and compression gate."""
     sd=Path(sd)
     if (sd/'result.json').exists():return load(sd/'result.json')
     before=content_stats(parent['source'],'hybrid',conf['port']);files=package(parent['source'],'hybrid')['files']
@@ -97,6 +107,7 @@ def integrate(number,sd,parent,history,engine,conf,scheduled,forced=False):
     result['finished_unix']=time.time();dump(sd/'result.json',result);return result
 
 def run():
+    """Execute a locked evolution chain for the configured rounds and return the final parent."""
     global proposal
     c=current();proposal=coding if c.get('proposer_kind','single')=='coding' else single
     group=c['representation'];assert group in ('hybrid','constrained','unconstrained')

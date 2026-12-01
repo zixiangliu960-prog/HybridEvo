@@ -1,8 +1,15 @@
+"""Search-split trajectory selection and step compression for optimizer prompts."""
 import json
 from pathlib import Path
 from ..io import load
 from ..config import current
+
 def train_examples(parent_eval):
+    """Select all failed search episodes plus one success per represented task type.
+
+    Each trace retains the first 3 steps, last 8 steps, and first 4 invalid-action
+    steps, with the initial observation capped at 3,500 characters.
+    """
     rows=[r for r in load(parent_eval/'results.json') if r['split']=='train']
     assert len(rows)==current().get('search_size',50) and all(r['id'].startswith('train:') for r in rows)
     chosen=[r for r in rows if not r['success']]

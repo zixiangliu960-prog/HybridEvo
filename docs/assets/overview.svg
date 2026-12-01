@@ -1,95 +1,249 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1360" height="976" viewBox="0 0 1360 976" role="img" aria-labelledby="title description">
-<title id="title">HybridEvo: hybrid harness execution and evolution</title>
-<desc id="description">The trusted host masks goal inputs to mechanism code, restores the goal in model requests, and injects natural-language knowledge. A frozen executor proposes actions, whose provenance is checked by the host. A separate optimizer reads search traces, proposes improvement and exploration candidates, and evaluates them before updating the harness. Periodic consolidation turns experience into reusable principles.</desc>
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="876" viewBox="0 0 1280 876" role="img" aria-labelledby="title description">
+<title id="title">HybridEvo: hybrid harness execution and evolution architecture</title>
+<desc id="description">Tiered architecture of HybridEvo. The Editable Hybrid Harness separates sandboxed mechanism code (core.py) from natural-language knowledge (principles.md and knowledge.json). Below it, the Trusted Host Boundary mediates every interaction: masking raw goals to code, restoring the real goal and injecting all knowledge into requests to the Frozen Executor, enforcing budgets, and checking action provenance before stepping the Environment. Search trajectories flow from the Environment into the Evolution Flywheel where a separate optimizer proposes improve and explore candidates, filters them on the search split, periodically consolidates experience into reusable principles, and loops accepted updates back into the Editable Hybrid Harness.</desc>
 <defs>
-      <marker id="gray" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M 1 1 L 9 5 L 1 9 Z" fill="#748298"/></marker>
-      <marker id="teal" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M 1 1 L 9 5 L 1 9 Z" fill="#087f83"/></marker>
+      <linearGradient id="grad-blue" x1="0%" y1="0%" x2="100%" y2="0%">
+        <stop offset="0%" stop-color="#f2f7ff"/>
+        <stop offset="100%" stop-color="#e4f0ff"/>
+      </linearGradient>
+      <linearGradient id="grad-lavender" x1="0%" y1="0%" x2="100%" y2="0%">
+        <stop offset="0%" stop-color="#f7f4ff"/>
+        <stop offset="100%" stop-color="#ede7fe"/>
+      </linearGradient>
+      <linearGradient id="grad-amber" x1="0%" y1="0%" x2="100%" y2="0%">
+        <stop offset="0%" stop-color="#fffdf5"/>
+        <stop offset="100%" stop-color="#fef3d6"/>
+      </linearGradient>
+      <linearGradient id="grad-mint" x1="0%" y1="0%" x2="100%" y2="0%">
+        <stop offset="0%" stop-color="#f0fdf9"/>
+        <stop offset="100%" stop-color="#ddf8ef"/>
+      </linearGradient>
+      <linearGradient id="grad-indigo" x1="0%" y1="0%" x2="100%" y2="0%">
+        <stop offset="0%" stop-color="#f2f5ff"/>
+        <stop offset="100%" stop-color="#e4ebff"/>
+      </linearGradient>
+      <linearGradient id="grad-flywheel" x1="0%" y1="0%" x2="100%" y2="0%">
+        <stop offset="0%" stop-color="#f5f2ff"/>
+        <stop offset="100%" stop-color="#eae4ff"/>
+      </linearGradient>
+      <filter id="soft-shadow" x="-8%" y="-12%" width="116%" height="132%">
+        <feDropShadow dx="0" dy="2" stdDeviation="3" flood-color="#1e293b" flood-opacity="0.07"/>
+      </filter>
+      <marker id="arr-slate" viewBox="0 0 10 10" refX="8.2" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse">
+        <path d="M 1 1.5 L 8.5 5 L 1 8.5 Z" fill="#64748b"/>
+      </marker>
+      <marker id="arr-teal" viewBox="0 0 10 10" refX="8.2" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse">
+        <path d="M 1 1.5 L 8.5 5 L 1 8.5 Z" fill="#0d9488"/>
+      </marker>
+      <marker id="arr-blue" viewBox="0 0 10 10" refX="8.2" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse">
+        <path d="M 1 1.5 L 8.5 5 L 1 8.5 Z" fill="#2563eb"/>
+      </marker>
+      <marker id="arr-amber" viewBox="0 0 10 10" refX="8.2" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse">
+        <path d="M 1 1.5 L 8.5 5 L 1 8.5 Z" fill="#b45309"/>
+      </marker>
+      <marker id="arr-indigo" viewBox="0 0 10 10" refX="8.2" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse">
+        <path d="M 1 1.5 L 8.5 5 L 1 8.5 Z" fill="#6366f1"/>
+      </marker>
+      <marker id="arr-loop" viewBox="0 0 10 10" refX="8.2" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse">
+        <path d="M 1 1.5 L 8.5 5 L 1 8.5 Z" fill="#7c69d6"/>
+      </marker>
     </defs>
-<g font-family="Arial, Helvetica, DejaVu Sans, sans-serif">
-<rect x="0" y="0" width="1360" height="976" rx="24" fill="#ffffff" stroke="none" stroke-width="1.5" />
-<rect x="40" y="38" width="10" height="55" rx="5" fill="#087f83" stroke="none" stroke-width="1.5" />
-<text x="68" y="66" font-size="34" font-weight="700" fill="#18283e" text-anchor="start"><tspan x="68" dy="0">HybridEvo</tspan></text>
-<text x="68" y="96" font-size="21" font-weight="400" fill="#5d6d82" text-anchor="start"><tspan x="68" dy="0">Evolve mechanisms and knowledge. Keep executor weights fixed.</tspan></text>
-<rect x="1056" y="43" width="264" height="44" rx="22" fill="#edf7f7" stroke="none" stroke-width="1.5" />
-<text x="1188" y="71" font-size="15" font-weight="700" fill="#087f83" text-anchor="middle"><tspan x="1188" dy="0">HYBRID REPRESENTATION</tspan></text>
-<rect x="40" y="124" width="1280" height="468" rx="20" fill="#f8fafc" stroke="#dce3eb" stroke-width="1.5" />
-<text x="64" y="157" font-size="17" font-weight="700" fill="#18283e" text-anchor="start"><tspan x="64" dy="0">01   EXECUTE</tspan></text>
-<text x="1278" y="157" font-size="17" font-weight="400" fill="#5d6d82" text-anchor="end"><tspan x="1278" dy="0">Each candidate runs through this interface</tspan></text>
-<rect x="64" y="202" width="214" height="78" rx="16" fill="#ffffff" stroke="#dce3eb" stroke-width="1.5" />
-<text x="84" y="234" font-size="21" font-weight="600" fill="#18283e" text-anchor="start"><tspan x="84" dy="0">Real task goal</tspan></text>
-<text x="84" y="260" font-size="17" font-weight="400" fill="#5d6d82" text-anchor="start"><tspan x="84" dy="0">Held by the host</tspan></text>
-<path d="M 171 280 V 302" fill="none" stroke="#748298" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#gray)"/>
-<rect x="64" y="306" width="214" height="64" rx="12" fill="#eff1f9" stroke="#d9d5ed" stroke-width="1.5" />
-<text x="171" y="345" font-size="20" font-weight="600" fill="#6552ab" text-anchor="middle"><tspan x="171" dy="0">Mask → {GOAL}</tspan></text>
-<path d="M 278 237 H 299 V 185 H 845 V 255" fill="none" stroke="#087f83" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#teal)"/>
-<rect x="521" y="172" width="200" height="25" rx="5" fill="#f8fafc" stroke="none" stroke-width="1.5" />
-<text x="621" y="190" font-size="16" font-weight="400" fill="#087f83" text-anchor="middle"><tspan x="621" dy="0">Bypasses mechanism code</tspan></text>
-<rect x="64" y="422" width="214" height="86" rx="16" fill="#ffffff" stroke="#dce3eb" stroke-width="1.5" />
-<text x="84" y="454" font-size="19" font-weight="600" fill="#18283e" text-anchor="start"><tspan x="84" dy="0">Environment state</tspan></text>
-<text x="84" y="482" font-size="17" font-weight="400" fill="#5d6d82" text-anchor="start"><tspan x="84" dy="0">Observation + actions</tspan></text>
-<text x="338" y="218" font-size="16" font-weight="700" fill="#6552ab" text-anchor="start"><tspan x="338" dy="0">EDITABLE HARNESS</tspan></text>
-<rect x="330" y="235" width="316" height="148" rx="16" fill="#f2effa" stroke="#d8d0ec" stroke-width="1.5" />
-<text x="352" y="268" font-size="23" font-weight="600" fill="#6552ab" text-anchor="start"><tspan x="352" dy="0">Mechanism code</tspan></text>
-<text x="352" y="297" font-size="18" font-weight="400" fill="#6552ab" text-anchor="start"><tspan x="352" dy="0">How the agent works</tspan></text>
-<text x="352" y="330" font-size="18" font-weight="400" fill="#5d6d82" text-anchor="start"><tspan x="352" dy="0">Explore · avoid loops</tspan><tspan x="352" dy="26">Manage context · track state</tspan></text>
-<path d="M 278 338 H 326" fill="none" stroke="#748298" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#gray)"/>
-<path d="M 278 467 H 302 V 362 H 326" fill="none" stroke="#748298" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#gray)"/>
-<path d="M 646 309 H 710" fill="none" stroke="#087f83" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#teal)"/>
-<text x="681" y="279" font-size="15" font-weight="400" fill="#5d6d82" text-anchor="middle"><tspan x="681" dy="0">Context</tspan><tspan x="681" dy="19">+ ranking</tspan></text>
-<rect x="330" y="407" width="316" height="114" rx="16" fill="#fff7e8" stroke="#ead6ad" stroke-width="1.5" />
-<text x="352" y="440" font-size="20" font-weight="600" fill="#986412" text-anchor="start"><tspan x="352" dy="0">Natural-language knowledge</tspan></text>
-<text x="352" y="470" font-size="18" font-weight="400" fill="#986412" text-anchor="start"><tspan x="352" dy="0">What the agent knows</tspan></text>
-<text x="352" y="497" font-size="17" font-weight="400" fill="#5d6d82" text-anchor="start"><tspan x="352" dy="0">Principles + reusable experience</tspan></text>
-<path d="M 646 465 H 710" fill="none" stroke="#087f83" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#teal)"/>
-<rect x="714" y="259" width="262" height="262" rx="16" fill="#ecf7f6" stroke="#9fcfcb" stroke-width="1.5" />
-<text x="738" y="296" font-size="24" font-weight="600" fill="#087f83" text-anchor="start"><tspan x="738" dy="0">Trusted host</tspan></text>
-<text x="738" y="323" font-size="17" font-weight="400" fill="#087f83" text-anchor="start"><tspan x="738" dy="0">Model-request boundary</tspan></text>
-<path d="M 738 342 H 952" fill="none" stroke="#a8cfca" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
-<text x="738" y="378" font-size="18" font-weight="400" fill="#18283e" text-anchor="start"><tspan x="738" dy="0">Restore the real goal</tspan><tspan x="738" dy="34">Inject all knowledge</tspan><tspan x="738" dy="34">Forward the model call</tspan></text>
-<text x="738" y="492" font-size="17" font-weight="400" fill="#5d6d82" text-anchor="start"><tspan x="738" dy="0">No weights are updated</tspan></text>
-<path d="M 976 310 H 1016" fill="none" stroke="#087f83" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#teal)"/>
-<rect x="1020" y="259" width="268" height="116" rx="16" fill="#18283e" stroke="none" stroke-width="1.5" />
-<text x="1044" y="294" font-size="23" font-weight="600" fill="#ffffff" text-anchor="start"><tspan x="1044" dy="0">Frozen executor</tspan></text>
-<text x="1044" y="325" font-size="17" font-weight="400" fill="#c7d7e9" text-anchor="start"><tspan x="1044" dy="0">Reasons about the real goal</tspan></text>
-<text x="1044" y="351" font-size="17" font-weight="400" fill="#c7d7e9" text-anchor="start"><tspan x="1044" dy="0">Returns a proposed action</tspan></text>
-<path d="M 1154 375 V 398" fill="none" stroke="#087f83" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#teal)"/>
-<rect x="1020" y="402" width="268" height="68" rx="12" fill="#ecf7f6" stroke="#9fcfcb" stroke-width="1.5" />
-<text x="1154" y="429" font-size="14" font-weight="700" fill="#087f83" text-anchor="middle"><tspan x="1154" dy="0">HOST CHECK</tspan></text>
-<text x="1154" y="453" font-size="20" font-weight="600" fill="#087f83" text-anchor="middle"><tspan x="1154" dy="0">Action provenance</tspan></text>
-<path d="M 1154 470 V 494" fill="none" stroke="#087f83" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#teal)"/>
-<rect x="1020" y="498" width="268" height="49" rx="12" fill="#ffffff" stroke="#dce3eb" stroke-width="1.5" />
-<text x="1154" y="529" font-size="20" font-weight="600" fill="#18283e" text-anchor="middle"><tspan x="1154" dy="0">Environment</tspan></text>
-<path d="M 1154 547 V 568 H 171 V 512" fill="none" stroke="#748298" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#gray)"/>
-<rect x="498" y="553" width="348" height="25" rx="5" fill="#f8fafc" stroke="none" stroke-width="1.5" />
-<text x="672" y="572" font-size="17" font-weight="400" fill="#5d6d82" text-anchor="middle"><tspan x="672" dy="0">New observations + valid actions</tspan></text>
-<rect x="40" y="616" width="1280" height="310" rx="20" fill="#f8fafc" stroke="#dce3eb" stroke-width="1.5" />
-<text x="64" y="651" font-size="17" font-weight="700" fill="#18283e" text-anchor="start"><tspan x="64" dy="0">02   EVOLVE</tspan></text>
-<text x="1278" y="651" font-size="17" font-weight="400" fill="#5d6d82" text-anchor="end"><tspan x="1278" dy="0">One parent · two proposals · search-set selection</tspan></text>
-<rect x="64" y="680" width="218" height="126" rx="16" fill="#ffffff" stroke="#dce3eb" stroke-width="1.5" />
-<text x="84" y="710" font-size="15" font-weight="700" fill="#5d6d82" text-anchor="start"><tspan x="84" dy="0">SEARCH TRACES</tspan></text>
-<text x="84" y="743" font-size="21" font-weight="600" fill="#18283e" text-anchor="start"><tspan x="84" dy="0">Task experience</tspan></text>
-<text x="84" y="772" font-size="17" font-weight="400" fill="#5d6d82" text-anchor="start"><tspan x="84" dy="0">Outcomes + trajectories</tspan></text>
-<path d="M 282 743 H 304" fill="none" stroke="#748298" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#gray)"/>
-<rect x="308" y="680" width="262" height="126" rx="16" fill="#ffffff" stroke="#dce3eb" stroke-width="1.5" />
-<text x="328" y="710" font-size="15" font-weight="700" fill="#5d6d82" text-anchor="start"><tspan x="328" dy="0">OPTIMIZER</tspan></text>
-<text x="328" y="742" font-size="18" font-weight="600" fill="#18283e" text-anchor="start"><tspan x="328" dy="0">Single call / coding agent</tspan></text>
-<text x="328" y="773" font-size="15" font-weight="400" fill="#5d6d82" text-anchor="start"><tspan x="328" dy="0">+ optional experience playbook</tspan></text>
-<path d="M 570 743 H 592" fill="none" stroke="#748298" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#gray)"/>
-<rect x="596" y="680" width="262" height="126" rx="16" fill="#f2effa" stroke="#d8d0ec" stroke-width="1.5" />
-<text x="616" y="710" font-size="15" font-weight="700" fill="#6552ab" text-anchor="start"><tspan x="616" dy="0">TWO CANDIDATES</tspan></text>
-<text x="616" y="743" font-size="22" font-weight="600" fill="#6552ab" text-anchor="start"><tspan x="616" dy="0">Improve · Explore</tspan></text>
-<text x="616" y="773" font-size="17" font-weight="400" fill="#5d6d82" text-anchor="start"><tspan x="616" dy="0">Edit code and/or knowledge</tspan></text>
-<path d="M 858 743 H 880" fill="none" stroke="#748298" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#gray)"/>
-<rect x="884" y="680" width="404" height="126" rx="16" fill="#ecf7f6" stroke="#9fcfcb" stroke-width="1.5" />
-<text x="904" y="710" font-size="15" font-weight="700" fill="#087f83" text-anchor="start"><tspan x="904" dy="0">EVALUATE + SELECT</tspan></text>
-<text x="904" y="742" font-size="22" font-weight="600" fill="#087f83" text-anchor="start"><tspan x="904" dy="0">Test on search tasks</tspan></text>
-<text x="904" y="773" font-size="18" font-weight="400" fill="#18283e" text-anchor="start"><tspan x="904" dy="0">Accept improvements · retain otherwise</tspan></text>
-<path d="M 1086 806 V 845 H 173 V 810" fill="none" stroke="#087f83" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#teal)"/>
-<rect x="453" y="829" width="414" height="30" rx="6" fill="#f8fafc" stroke="none" stroke-width="1.5" />
-<text x="660" y="850" font-size="18" font-weight="400" fill="#087f83" text-anchor="middle"><tspan x="660" dy="0">Next round · retain the parent if rejected</tspan></text>
-<text x="64" y="896" font-size="18" font-weight="600" fill="#986412" text-anchor="start"><tspan x="64" dy="0">Periodic consolidation: experience → reusable principles</tspan></text>
-<text x="1288" y="896" font-size="18" font-weight="400" fill="#5d6d82" text-anchor="end"><tspan x="1288" dy="0">Both layers can evolve</tspan></text>
-<text x="40" y="955" font-size="17" font-weight="400" fill="#5d6d82" text-anchor="start"><tspan x="40" dy="0">Frozen prompts and gates · Goal-masked code inputs · Sandboxed candidate execution</tspan></text>
-<text x="1320" y="955" font-size="17" font-weight="700" fill="#087f83" text-anchor="end"><tspan x="1320" dy="0">hybridevo</tspan></text>
+<g font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, 'DejaVu Sans', sans-serif">
+<rect x="0" y="0" width="1280" height="876" rx="0" fill="#ffffff"/>
+<text x="640" y="48" font-size="28" font-weight="700" fill="#0f172a" text-anchor="middle"><tspan x="640" dy="0">HybridEvo · Architecture Overview</tspan></text>
+<text x="640" y="74" font-size="14.5" font-weight="400" fill="#64748b" text-anchor="middle"><tspan x="640" dy="0">Keep executor weights fixed · Evolve separated mechanism code and natural-language knowledge</tspan></text>
+<rect x="36" y="94" width="1080" height="210" rx="18" fill="url(#grad-lavender)" stroke="#d6c9f7" stroke-width="1.4"/>
+<line x1="134" y1="132" x2="134" y2="141" stroke="#5b21b6" stroke-width="2.4" stroke-linecap="round"/>
+<circle cx="134" cy="129" r="3.6" fill="#ede9fe" stroke="#5b21b6" stroke-width="2.2"/>
+<rect x="107" y="150" width="6" height="15" rx="3" fill="#ede9fe" stroke="#5b21b6" stroke-width="2.1"/>
+<rect x="155" y="150" width="6" height="15" rx="3" fill="#ede9fe" stroke="#5b21b6" stroke-width="2.1"/>
+<rect x="113" y="141" width="42" height="33" rx="12" fill="#ffffff" stroke="#5b21b6" stroke-width="2.4"/>
+<rect x="119" y="147" width="30" height="17" rx="7" fill="#ede9fe"/>
+<circle cx="127" cy="155" r="2.8" fill="#5b21b6"/>
+<circle cx="141" cy="155" r="2.8" fill="#5b21b6"/>
+<path d="M 128 165 Q 134 169.5 140 165" fill="none" stroke="#5b21b6" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="134" y="218" font-size="16.5" font-weight="700" fill="#1e1b4b" text-anchor="middle"><tspan x="134" dy="0">Editable Hybrid</tspan><tspan x="134" dy="21">Harness</tspan></text>
+<rect x="64" y="254" width="140" height="23" rx="11" fill="#ffffff" stroke="#c4b5fd" stroke-width="1.1"/>
+<text x="134.0" y="268.93" font-size="9.8" font-weight="700" fill="#6d28d9" text-anchor="middle"><tspan x="134.0" dy="0">CODE + KNOWLEDGE</tspan></text>
+<line x1="232" y1="112" x2="232" y2="286" stroke="#d6c9f7" stroke-width="1.4" stroke-linecap="round"/>
+<rect x="248" y="108" width="436" height="182" rx="14" fill="#fbfaff" stroke="#d6c9f7" stroke-width="1.3"/>
+<path d="M 267 126.5 L 262.5 131 L 267 135.5" fill="none" stroke="#6d28d9" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 273 126.5 L 277.5 131 L 273 135.5" fill="none" stroke="#6d28d9" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+<line x1="271.2" y1="125.5" x2="268.8" y2="136.5" stroke="#6d28d9" stroke-width="1.6" stroke-linecap="round"/>
+<text x="286" y="136" font-size="15.5" font-weight="700" fill="#5b21b6" text-anchor="start"><tspan x="286" dy="0">Mechanism Code</tspan></text>
+<rect x="438" y="119" width="78" height="22" rx="8" fill="#ede9fe" stroke="#c4b5fd" stroke-width="1.1"/>
+<text x="477.0" y="133.85" font-size="11" font-weight="700" fill="#5b21b6" text-anchor="middle" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, 'DejaVu Sans Mono', monospace"><tspan x="477.0" dy="0">core.py</tspan></text>
+<rect x="526" y="119" width="142" height="22" rx="8" fill="#f1f5f9" stroke="#cbd5e1" stroke-width="1.1"/>
+<text x="597.0" y="133.325" font-size="9.5" font-weight="700" fill="#475569" text-anchor="middle"><tspan x="597.0" dy="0">LINUX OS SANDBOX</tspan></text>
+<text x="264" y="158" font-size="11.5" font-weight="400" fill="#6d28d9" text-anchor="start"><tspan x="264" dy="0">How the agent works · sees {GOAL} placeholder, never raw goal</tspan></text>
+<rect x="264" y="172" width="196" height="38" rx="10" fill="#ffffff" stroke="#e2e8f0" stroke-width="1.0" filter="url(#soft-shadow)"/>
+<circle cx="286" cy="191.0" r="7.2" fill="none" stroke="#6d28d9" stroke-width="1.7"/>
+<path d="M 289 188.0 L 287.2 192.2 L 283 194.0 L 284.8 189.8 Z" fill="#6d28d9" stroke="#6d28d9" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="302" y="195.55" font-size="13" font-weight="600" fill="#0f172a" text-anchor="start"><tspan x="302" dy="0">Exploration</tspan></text>
+<rect x="472" y="172" width="196" height="38" rx="10" fill="#ffffff" stroke="#e2e8f0" stroke-width="1.0" filter="url(#soft-shadow)"/>
+<path d="M 494 184.5 L 501.5 188.5 L 494 192.5 L 486.5 188.5 Z" fill="none" stroke="#6d28d9" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 487 193.0 L 494 197.0 L 501 193.0" fill="none" stroke="#6d28d9" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="510" y="195.55" font-size="13" font-weight="600" fill="#0f172a" text-anchor="start"><tspan x="510" dy="0">Context &amp; State</tspan></text>
+<rect x="264" y="220" width="196" height="38" rx="10" fill="#ffffff" stroke="#e2e8f0" stroke-width="1.0" filter="url(#soft-shadow)"/>
+<path d="M 291.5 237.0 A 6 6 0 1 0 290.5 242.5" fill="none" stroke="#6d28d9" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 289.2 233.8 L 292.2 237.5 L 288.2 238.0" fill="none" stroke="#6d28d9" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="302" y="243.55" font-size="13" font-weight="600" fill="#0f172a" text-anchor="start"><tspan x="302" dy="0">Loop Avoidance</tspan></text>
+<rect x="472" y="220" width="196" height="38" rx="10" fill="#ffffff" stroke="#e2e8f0" stroke-width="1.0" filter="url(#soft-shadow)"/>
+<line x1="487" y1="234.5" x2="501" y2="234.5" stroke="#6d28d9" stroke-width="1.5" stroke-linecap="round"/>
+<circle cx="491.5" cy="234.5" r="2.1" fill="#ffffff" stroke="#6d28d9" stroke-width="1.6"/>
+<line x1="487" y1="239.0" x2="501" y2="239.0" stroke="#6d28d9" stroke-width="1.5" stroke-linecap="round"/>
+<circle cx="497.0" cy="239.0" r="2.1" fill="#ffffff" stroke="#6d28d9" stroke-width="1.6"/>
+<line x1="487" y1="243.5" x2="501" y2="243.5" stroke="#6d28d9" stroke-width="1.5" stroke-linecap="round"/>
+<circle cx="493.0" cy="243.5" r="2.1" fill="#ffffff" stroke="#6d28d9" stroke-width="1.6"/>
+<text x="510" y="243.55" font-size="13" font-weight="600" fill="#0f172a" text-anchor="start"><tspan x="510" dy="0">Action Ranking</tspan></text>
+<text x="466" y="279" font-size="11" font-weight="400" fill="#64748b" text-anchor="middle"><tspan x="466" dy="0">Isolated via unshare + libseccomp + read-only root · Python stdlib only</tspan></text>
+<rect x="698" y="108" width="402" height="182" rx="14" fill="url(#grad-amber)" stroke="#f5d38e" stroke-width="1.3"/>
+<path d="M 713 125.5 H 719 A 2 2 0 0 1 721 127.5 V 137 H 713 Z" fill="none" stroke="#b45309" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 727 125.5 H 721 A 2 2 0 0 0 719 127.5 V 137 H 727 Z" fill="none" stroke="#b45309" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="736" y="136" font-size="15.5" font-weight="700" fill="#92400e" text-anchor="start"><tspan x="736" dy="0">Natural-Language Knowledge</tspan></text>
+<text x="714" y="158" font-size="11.5" font-weight="400" fill="#b45309" text-anchor="start"><tspan x="714" dy="0">What the agent knows · injected in full by trusted host</tspan></text>
+<rect x="714" y="172" width="370" height="40" rx="10" fill="#ffffff" stroke="#f3d89c" stroke-width="1.0" filter="url(#soft-shadow)"/>
+<path d="M 729.2 185.2 H 738.8 V 198.8 L 734 195.2 L 729.2 198.8 Z" fill="none" stroke="#b45309" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="750" y="196.5" font-size="12.5" font-weight="700" fill="#92400e" text-anchor="start" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, 'DejaVu Sans Mono', monospace"><tspan x="750" dy="0">principles.md</tspan></text>
+<text x="868" y="196.5" font-size="12" font-weight="400" fill="#334155" text-anchor="start"><tspan x="868" dy="0">Reusable principles (≤600 tok)</tspan></text>
+<rect x="714" y="220" width="370" height="40" rx="10" fill="#ffffff" stroke="#f3d89c" stroke-width="1.0" filter="url(#soft-shadow)"/>
+<path d="M 728 235.5 A 6 2.5 0 1 0 740 235.5 A 6 2.5 0 1 0 728 235.5" fill="none" stroke="#b45309" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 728 235.5 V 244.5 A 6 2.5 0 0 0 740 244.5 V 235.5" fill="none" stroke="#b45309" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 728 240 A 6 2.5 0 0 0 740 240" fill="none" stroke="#b45309" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="750" y="244.5" font-size="12.5" font-weight="700" fill="#92400e" text-anchor="start" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, 'DejaVu Sans Mono', monospace"><tspan x="750" dy="0">knowledge.json</tspan></text>
+<text x="876" y="244.5" font-size="12" font-weight="400" fill="#334155" text-anchor="start"><tspan x="876" dy="0">Experience (≤30 / ≤2k tok)</tspan></text>
+<text x="899" y="279" font-size="11" font-weight="400" fill="#78350f" text-anchor="middle"><tspan x="899" dy="0">Entries cite search episode IDs · frozen Qwen3 tokenizer cap</tspan></text>
+<line x1="420" y1="308" x2="420" y2="336" stroke="#64748b" stroke-width="2.2" stroke-linecap="round" marker-end="url(#arr-slate)" marker-start="url(#arr-slate)"/>
+<text x="434" y="326" font-size="11.5" font-weight="500" fill="#334155" text-anchor="start"><tspan x="434" dy="0">{GOAL} + obs · LLM call / reply · candidate action</tspan></text>
+<line x1="852" y1="304" x2="852" y2="336" stroke="#b45309" stroke-width="2.2" stroke-linecap="round" marker-end="url(#arr-amber)"/>
+<text x="866" y="326" font-size="11.5" font-weight="600" fill="#92400e" text-anchor="start"><tspan x="866" dy="0">All principles &amp; knowledge</tspan></text>
+<rect x="36" y="339" width="1080" height="106" rx="16" fill="url(#grad-mint)" stroke="#9ee5ce" stroke-width="1.4"/>
+<path d="M 80 374 L 95 381 V 393 C 95 402 87.5 408 80 411 C 72.5 408 65 402 65 393 V 381 Z" fill="#ccfbf1" stroke="#0d9488" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 74.5 393 L 78.8 397.5 L 87 387.5" fill="none" stroke="#0d9488" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="110" y="384" font-size="16" font-weight="700" fill="#0f172a" text-anchor="start"><tspan x="110" dy="0">Trusted Host</tspan><tspan x="110" dy="20">Boundary</tspan></text>
+<text x="110" y="426" font-size="11" font-weight="600" fill="#0f766e" text-anchor="start"><tspan x="110" dy="0">Mediation &amp; Gate</tspan></text>
+<line x1="232" y1="355" x2="232" y2="429" stroke="#a7f3d0" stroke-width="1.4" stroke-linecap="round"/>
+<rect x="248" y="353" width="202" height="62" rx="11" fill="#ffffff" stroke="#ccf5e7" stroke-width="1.0" filter="url(#soft-shadow)"/>
+<path d="M 260.5 375 Q 268 368.5 275.5 375 Q 268 381.5 260.5 375 Z" fill="none" stroke="#0d9488" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+<line x1="262" y1="380.5" x2="274" y2="369.5" stroke="#0d9488" stroke-width="1.8" stroke-linecap="round"/>
+<text x="283" y="380" font-size="13" font-weight="700" fill="#0f172a" text-anchor="start"><tspan x="283" dy="0">Goal Masking</tspan></text>
+<text x="262" y="402" font-size="11" font-weight="400" fill="#64748b" text-anchor="start"><tspan x="262" dy="0">Raw goal → {GOAL} for code</tspan></text>
+<rect x="464" y="353" width="214" height="62" rx="11" fill="#ffffff" stroke="#ccf5e7" stroke-width="1.0" filter="url(#soft-shadow)"/>
+<path d="M 477 372 H 490.5" fill="none" stroke="#0d9488" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 487.5 369 L 491 372 L 487.5 375" fill="none" stroke="#0d9488" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 491 378 H 477.5" fill="none" stroke="#0d9488" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 480.5 375 L 477 378 L 480.5 381" fill="none" stroke="#0d9488" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="499" y="380" font-size="13" font-weight="700" fill="#0f172a" text-anchor="start"><tspan x="499" dy="0">Outbound Proxy</tspan></text>
+<text x="478" y="402" font-size="11" font-weight="400" fill="#64748b" text-anchor="start"><tspan x="478" dy="0">Restores goal + injects knowledge</tspan></text>
+<rect x="692" y="353" width="208" height="62" rx="11" fill="#ffffff" stroke="#ccf5e7" stroke-width="1.0" filter="url(#soft-shadow)"/>
+<path d="M 712 367.8 L 718 370.5 V 375.5 C 718 379.2 715 381.5 712 382.5 C 709 381.5 706 379.2 706 375.5 V 370.5 Z" fill="none" stroke="#0d9488" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 709.5 375.5 L 711.5 377.5 L 715 373" fill="none" stroke="#0d9488" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="727" y="380" font-size="13" font-weight="700" fill="#0f172a" text-anchor="start"><tspan x="727" dy="0">Action Provenance</tspan></text>
+<text x="706" y="402" font-size="11" font-weight="400" fill="#64748b" text-anchor="start"><tspan x="706" dy="0">Reply / resolver · ≥1 call/step</tspan></text>
+<rect x="914" y="353" width="186" height="62" rx="11" fill="#ffffff" stroke="#ccf5e7" stroke-width="1.0" filter="url(#soft-shadow)"/>
+<rect x="928.5" y="374" width="11" height="8" rx="2.2" fill="none" stroke="#0d9488" stroke-width="1.6"/>
+<path d="M 930.8 374 V 371.2 A 3.2 3.2 0 0 1 937.2 371.2 V 374" fill="none" stroke="#0d9488" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="949" y="380" font-size="13" font-weight="700" fill="#0f172a" text-anchor="start"><tspan x="949" dy="0">Budget &amp; Sandbox</tspan></text>
+<text x="928" y="402" font-size="11" font-weight="400" fill="#64748b" text-anchor="start"><tspan x="928" dy="0">temp=0 · call &amp; token caps</tspan></text>
+<text x="674" y="434" font-size="11" font-weight="400" fill="#0f766e" text-anchor="middle"><tspan x="674" dy="0">Input isolation on goal text &amp; output provenance check on actions · ScienceWorld also keeps executor thought private on host</tspan></text>
+<line x1="288" y1="449" x2="288" y2="476" stroke="#0d9488" stroke-width="2.2" stroke-linecap="round" marker-end="url(#arr-teal)" marker-start="url(#arr-teal)"/>
+<text x="302" y="467" font-size="11.5" font-weight="600" fill="#0f766e" text-anchor="start"><tspan x="302" dy="0">Real goal + knowledge  /  Model reply</tspan></text>
+<line x1="820" y1="449" x2="820" y2="476" stroke="#2563eb" stroke-width="2.2" stroke-linecap="round" marker-end="url(#arr-blue)" marker-start="url(#arr-blue)"/>
+<text x="834" y="467" font-size="11.5" font-weight="600" fill="#2563eb" text-anchor="start"><tspan x="834" dy="0">Verified action  /  Goal, obs &amp; legal actions</tspan></text>
+<rect x="36" y="479" width="530" height="142" rx="16" fill="url(#grad-indigo)" stroke="#c2cefa" stroke-width="1.3"/>
+<rect x="70" y="522" width="24" height="24" rx="6" fill="#e0e7ff" stroke="#3730a3" stroke-width="2.2"/>
+<rect x="77" y="529" width="10" height="10" rx="2.5" fill="#ffffff" stroke="#3730a3" stroke-width="1.8"/>
+<line x1="76" y1="516" x2="76" y2="522" stroke="#3730a3" stroke-width="2.0" stroke-linecap="round"/>
+<line x1="76" y1="546" x2="76" y2="552" stroke="#3730a3" stroke-width="2.0" stroke-linecap="round"/>
+<line x1="64" y1="528" x2="70" y2="528" stroke="#3730a3" stroke-width="2.0" stroke-linecap="round"/>
+<line x1="94" y1="528" x2="100" y2="528" stroke="#3730a3" stroke-width="2.0" stroke-linecap="round"/>
+<line x1="82" y1="516" x2="82" y2="522" stroke="#3730a3" stroke-width="2.0" stroke-linecap="round"/>
+<line x1="82" y1="546" x2="82" y2="552" stroke="#3730a3" stroke-width="2.0" stroke-linecap="round"/>
+<line x1="64" y1="534" x2="70" y2="534" stroke="#3730a3" stroke-width="2.0" stroke-linecap="round"/>
+<line x1="94" y1="534" x2="100" y2="534" stroke="#3730a3" stroke-width="2.0" stroke-linecap="round"/>
+<line x1="88" y1="516" x2="88" y2="522" stroke="#3730a3" stroke-width="2.0" stroke-linecap="round"/>
+<line x1="88" y1="546" x2="88" y2="552" stroke="#3730a3" stroke-width="2.0" stroke-linecap="round"/>
+<line x1="64" y1="540" x2="70" y2="540" stroke="#3730a3" stroke-width="2.0" stroke-linecap="round"/>
+<line x1="94" y1="540" x2="100" y2="540" stroke="#3730a3" stroke-width="2.0" stroke-linecap="round"/>
+<text x="114" y="530" font-size="16.5" font-weight="700" fill="#0f172a" text-anchor="start"><tspan x="114" dy="0">Frozen</tspan><tspan x="114" dy="21">Executor</tspan></text>
+<rect x="58" y="574" width="126" height="23" rx="11" fill="#1e293b" stroke="#334155" stroke-width="1.1"/>
+<text x="121.0" y="589.0" font-size="10" font-weight="700" fill="#38bdf8" text-anchor="middle"><tspan x="121.0" dy="0">WEIGHTS FIXED</tspan></text>
+<line x1="202" y1="497" x2="202" y2="603" stroke="#c7d2fe" stroke-width="1.4" stroke-linecap="round"/>
+<circle cx="220" cy="506" r="3.0" fill="#4338ca"/>
+<text x="233" y="510" font-size="12.5" font-weight="400" fill="#0f172a" text-anchor="start"><tspan x="233" dy="0">Receives real task goal &amp; observation</tspan></text>
+<circle cx="220" cy="534" r="3.0" fill="#4338ca"/>
+<text x="233" y="538" font-size="12.5" font-weight="400" fill="#0f172a" text-anchor="start"><tspan x="233" dy="0">Reads all injected principles &amp; knowledge</tspan></text>
+<circle cx="220" cy="562" r="3.0" fill="#4338ca"/>
+<text x="233" y="566" font-size="12.5" font-weight="400" fill="#0f172a" text-anchor="start"><tspan x="233" dy="0">Reasons &amp; proposes next environment action</tspan></text>
+<circle cx="220" cy="590" r="3.0" fill="#4338ca"/>
+<text x="233" y="594" font-size="12.5" font-weight="400" fill="#0f172a" text-anchor="start"><tspan x="233" dy="0">Weights stay frozen (no fine-tuning)</tspan></text>
+<rect x="586" y="479" width="530" height="142" rx="16" fill="url(#grad-blue)" stroke="#bfdbfe" stroke-width="1.3"/>
+<circle cx="632" cy="536" r="15.5" fill="#dbeafe" stroke="#2563eb" stroke-width="2.2"/>
+<path d="M 617 536 H 647" fill="none" stroke="#2563eb" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 632 520.5 C 623.5 528 623.5 544 632 551.5" fill="none" stroke="#2563eb" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 632 520.5 C 640.5 528 640.5 544 632 551.5" fill="none" stroke="#2563eb" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="662" y="534" font-size="16.5" font-weight="700" fill="#0f172a" text-anchor="start"><tspan x="662" dy="0">Environment</tspan></text>
+<rect x="610" y="574" width="152" height="23" rx="11" fill="#ffffff" stroke="#bfdbfe" stroke-width="1.1"/>
+<text x="686.0" y="589.0" font-size="10" font-weight="700" fill="#2563eb" text-anchor="middle"><tspan x="686.0" dy="0">ALFWorld · ScienceWorld</tspan></text>
+<line x1="776" y1="497" x2="776" y2="603" stroke="#bfdbfe" stroke-width="1.4" stroke-linecap="round"/>
+<circle cx="794" cy="506" r="3.0" fill="#2563eb"/>
+<text x="807" y="510" font-size="12.5" font-weight="400" fill="#0f172a" text-anchor="start"><tspan x="807" dy="0">Executes host-verified actions safely</tspan></text>
+<circle cx="794" cy="534" r="3.0" fill="#2563eb"/>
+<text x="807" y="538" font-size="12.5" font-weight="400" fill="#0f172a" text-anchor="start"><tspan x="807" dy="0">Emits real goal, observations &amp; legal actions</tspan></text>
+<circle cx="794" cy="562" r="3.0" fill="#2563eb"/>
+<text x="807" y="566" font-size="12.5" font-weight="400" fill="#0f172a" text-anchor="start"><tspan x="807" dy="0">ALFWorld (50 steps) · ScienceWorld (100 steps)</tspan></text>
+<circle cx="794" cy="590" r="3.0" fill="#2563eb"/>
+<text x="807" y="594" font-size="12.5" font-weight="400" fill="#0f172a" text-anchor="start"><tspan x="807" dy="0">Records search-split episode trajectories</tspan></text>
+<line x1="670" y1="621" x2="670" y2="653" stroke="#6366f1" stroke-width="2.3" stroke-linecap="round" marker-end="url(#arr-indigo)"/>
+<text x="684" y="643" font-size="11.5" font-weight="500" fill="#334155" text-anchor="start"><tspan x="684" dy="0">Search trajectories &amp; outcomes (search split only · monitoring never selects)</tspan></text>
+<rect x="36" y="656" width="1080" height="184" rx="18" fill="url(#grad-flywheel)" stroke="#cdc2f8" stroke-width="1.4"/>
+<path d="M 72 732 C 63 732 63 748 72 748 C 79 748 85 732 92 732 C 101 732 101 748 92 748 C 85 748 79 732 72 732 Z" fill="none" stroke="#6d28d9" stroke-width="2.7" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="114" y="730" font-size="16.5" font-weight="700" fill="#1e1b4b" text-anchor="start"><tspan x="114" dy="0">Evolution</tspan><tspan x="114" dy="21">Flywheel</tspan></text>
+<text x="114" y="773" font-size="11.5" font-weight="600" fill="#6d28d9" text-anchor="start"><tspan x="114" dy="0">Separate optimizer</tspan></text>
+<line x1="232" y1="674" x2="232" y2="822" stroke="#d6c9f7" stroke-width="1.4" stroke-linecap="round"/>
+<rect x="248" y="672" width="192" height="82" rx="12" fill="#ffffff" stroke="#e2e8f0" stroke-width="1.0" filter="url(#soft-shadow)"/>
+<path d="M 264.5 687 H 271.5 L 275.5 691 V 701 H 264.5 Z" fill="none" stroke="#2563eb" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/>
+<line x1="267.5" y1="694.5" x2="272.5" y2="694.5" stroke="#2563eb" stroke-width="1.5" stroke-linecap="round"/>
+<line x1="267.5" y1="697.8" x2="272.5" y2="697.8" stroke="#2563eb" stroke-width="1.5" stroke-linecap="round"/>
+<text x="286" y="699" font-size="13.5" font-weight="700" fill="#0f172a" text-anchor="start"><tspan x="286" dy="0">Search Traces</tspan></text>
+<text x="264" y="722" font-size="11.5" font-weight="400" fill="#64748b" text-anchor="start"><tspan x="264" dy="0">All failures + 1/type</tspan><tspan x="264" dy="17">compressed key steps</tspan></text>
+<rect x="462" y="672" width="214" height="82" rx="12" fill="#ffffff" stroke="#e2e8f0" stroke-width="1.0" filter="url(#soft-shadow)"/>
+<rect x="479.5" y="689.5" width="9" height="9" rx="2" fill="none" stroke="#3730a3" stroke-width="1.6"/>
+<line x1="482" y1="686.5" x2="482" y2="689.5" stroke="#3730a3" stroke-width="1.5" stroke-linecap="round"/>
+<line x1="482" y1="698.5" x2="482" y2="701.5" stroke="#3730a3" stroke-width="1.5" stroke-linecap="round"/>
+<line x1="476.5" y1="692" x2="479.5" y2="692" stroke="#3730a3" stroke-width="1.5" stroke-linecap="round"/>
+<line x1="488.5" y1="692" x2="491.5" y2="692" stroke="#3730a3" stroke-width="1.5" stroke-linecap="round"/>
+<line x1="486" y1="686.5" x2="486" y2="689.5" stroke="#3730a3" stroke-width="1.5" stroke-linecap="round"/>
+<line x1="486" y1="698.5" x2="486" y2="701.5" stroke="#3730a3" stroke-width="1.5" stroke-linecap="round"/>
+<line x1="476.5" y1="696" x2="479.5" y2="696" stroke="#3730a3" stroke-width="1.5" stroke-linecap="round"/>
+<line x1="488.5" y1="696" x2="491.5" y2="696" stroke="#3730a3" stroke-width="1.5" stroke-linecap="round"/>
+<text x="500" y="699" font-size="13.5" font-weight="700" fill="#0f172a" text-anchor="start"><tspan x="500" dy="0">Optimizer</tspan></text>
+<text x="478" y="722" font-size="11.5" font-weight="400" fill="#64748b" text-anchor="start"><tspan x="478" dy="0">Single-call / coding agent</tspan><tspan x="478" dy="17">optional playbook (off)</tspan></text>
+<rect x="698" y="672" width="178" height="82" rx="12" fill="#ffffff" stroke="#e2e8f0" stroke-width="1.0" filter="url(#soft-shadow)"/>
+<circle cx="715.5" cy="689" r="2.2" fill="none" stroke="#6d28d9" stroke-width="1.6"/>
+<circle cx="715.5" cy="699" r="2.2" fill="none" stroke="#6d28d9" stroke-width="1.6"/>
+<circle cx="724.5" cy="695" r="2.2" fill="none" stroke="#6d28d9" stroke-width="1.6"/>
+<line x1="715.5" y1="691.2" x2="715.5" y2="696.8" stroke="#6d28d9" stroke-width="1.6" stroke-linecap="round"/>
+<path d="M 715.5 691.5 C 715.5 695 724.5 691.5 724.5 692.8" fill="none" stroke="#6d28d9" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="736" y="699" font-size="13.5" font-weight="700" fill="#0f172a" text-anchor="start"><tspan x="736" dy="0">2 Candidates</tspan></text>
+<text x="714" y="722" font-size="11.5" font-weight="400" fill="#64748b" text-anchor="start"><tspan x="714" dy="0">Improve &amp; Explore</tspan><tspan x="714" dy="17">from same parent</tspan></text>
+<rect x="898" y="672" width="202" height="82" rx="12" fill="#ffffff" stroke="#e2e8f0" stroke-width="1.0" filter="url(#soft-shadow)"/>
+<circle cx="920" cy="694" r="7.2" fill="none" stroke="#0d9488" stroke-width="1.7"/>
+<path d="M 916.5 694.3 L 919.2 697.1 L 924.0 691.4" fill="none" stroke="#0d9488" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="936" y="699" font-size="13.5" font-weight="700" fill="#0f172a" text-anchor="start"><tspan x="936" dy="0">Search-Split Gate</tspan></text>
+<text x="914" y="722" font-size="11.5" font-weight="400" fill="#64748b" text-anchor="start"><tspan x="914" dy="0">≥+3 direct · +1..+2 rerun</tspan><tspan x="914" dy="17">0 provenance violations</tspan></text>
+<line x1="442" y1="713" x2="458" y2="713" stroke="#8b7ad8" stroke-width="2.0" stroke-linecap="round" marker-end="url(#arr-loop)"/>
+<line x1="678" y1="713" x2="694" y2="713" stroke="#8b7ad8" stroke-width="2.0" stroke-linecap="round" marker-end="url(#arr-loop)"/>
+<line x1="878" y1="713" x2="894" y2="713" stroke="#8b7ad8" stroke-width="2.0" stroke-linecap="round" marker-end="url(#arr-loop)"/>
+<rect x="248" y="770" width="852" height="52" rx="12" fill="url(#grad-amber)" stroke="#f5cf7f" stroke-width="1.2"/>
+<path d="M 272 788.5 L 274 794 L 279.5 796 L 274 798 L 272 803.5 L 270 798 L 264.5 796 L 270 794 Z" fill="#fef3c7" stroke="#b45309" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="290" y="792" font-size="13" font-weight="700" fill="#92400e" text-anchor="start"><tspan x="290" dy="0">Periodic Consolidation (every 5 rounds)</tspan></text>
+<text x="290" y="811" font-size="11.5" font-weight="400" fill="#78350f" text-anchor="start"><tspan x="290" dy="0">Distills search experience → reusable principles &amp; compact mechanisms · 5-task smoke check + compression / new-mechanism gate</tspan></text>
+<path d="M 1116 748 H 1172 Q 1196 748 1196 724 V 223 Q 1196 199 1172 199 H 1122" fill="none" stroke="#7c69d6" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arr-loop)"/>
+<rect x="1126" y="430" width="140" height="86" rx="24" fill="#f4f0ff" stroke="#bfb0f5" stroke-width="1.4" filter="url(#soft-shadow)"/>
+<text x="1196" y="455" font-size="13.5" font-weight="700" fill="#5b21b6" text-anchor="middle"><tspan x="1196" dy="0">Harness</tspan><tspan x="1196" dy="17">Update</tspan></text>
+<text x="1196" y="490" font-size="10.5" font-weight="400" fill="#334155" text-anchor="middle"><tspan x="1196" dy="0">Code / knowledge</tspan><tspan x="1196" dy="14">(else keep parent)</tspan></text>
+<text x="36" y="862" font-size="11.5" font-weight="400" fill="#94a3b8" text-anchor="start"><tspan x="36" dy="0">Frozen prompts &amp; gates · Goal input isolation · Action provenance check · OS-sandboxed execution</tspan></text>
+<text x="1116" y="862" font-size="12" font-weight="700" fill="#6d28d9" text-anchor="end" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, 'DejaVu Sans Mono', monospace"><tspan x="1116" dy="0">hybridevo</tspan></text>
 </g>
 </svg>

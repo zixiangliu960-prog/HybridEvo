@@ -1,9 +1,20 @@
+"""Command-line entry point for HybridEvo.
+
+Subcommands:
+- ``gate`` / ``tool-gate``: run pre-flight OS sandbox security probes.
+- ``evolve``: execute the search-split harness evolution loop.
+- ``evaluate``: evaluate a single materialized harness (pass ``--harness``
+  with a fresh ``run_dir`` to test a different candidate).
+- ``generate-playbook``: synthesize the optional optimizer playbook from
+  six explicitly listed evolution chain roots.
+"""
 import argparse,json,os
 from pathlib import Path
 from .config import configure
 from .io import load,dump
 
 def main():
+    """Parse CLI arguments, load explicit YAML config, and dispatch subcommand."""
     os.umask(0o077)
     p=argparse.ArgumentParser();p.add_argument('command',choices=['gate','tool-gate','evolve','evaluate','generate-playbook'])
     p.add_argument('--config',required=True);p.add_argument('--harness');a=p.parse_args();c=configure(a.config)
